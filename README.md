@@ -1,3 +1,7 @@
+
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/8b694a40-0575-43d9-a44e-c016a73d3635" />
+
+
 # 💳 Credit Card Customer Segmentation
 
 This project is built on unsupervised clustering in machine learning. It covers K-Means, Agglomerative Hierarchical Clustering and DBSCAN, compares how each algorithm groups credit card holders by their spending, cash advance, payment and credit-limit behaviour, selects parameters with the elbow method, silhouette score and k-distance plots, and turns the resulting segments into business actions that help the bank decide which customers to target and how. The final scaler and K-Means model are saved with `joblib` and wrapped in a `predict_segment()` function for scoring new cardholders.
