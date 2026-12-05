@@ -143,6 +143,11 @@ top10 = df.nlargest(10, "CASH_ADVANCE")
 
 ## 🔧 Part 2: Feature Engineering & Preprocessing
 
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/d6feae0f-bf9a-47cd-ac63-b885d935e220" />
+
+
+---
+
 ### 5. Engineer behavioural features.
 
 ```python
