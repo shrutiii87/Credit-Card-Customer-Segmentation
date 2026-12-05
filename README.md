@@ -29,13 +29,21 @@ The task is to explore and clean the data, engineer behavioural features, handle
 
 ## 🛠 Tools Used
 
-- **Language:** Python
-- **Environment:** Jupyter Notebook
-- **Data handling:** Pandas, NumPy
-- **Modelling:** scikit-learn (KMeans, AgglomerativeClustering, DBSCAN, PCA, StandardScaler), SciPy (linkage, dendrogram), kneed (knee detection)
-- **Visualisation:** Matplotlib, Seaborn
-- **Deployment:** joblib
-- **Algorithms:** K-Means, Hierarchical (Ward / Complete / Average), DBSCAN
+<div>
+<img src="https://img.shields.io/badge/Python-172B4D?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-244A73?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-315C87?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-3B6F9C?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-477FA8?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-568DB5?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-315C87?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-244A73?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/K--Means-172B4D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hierarchical-315C87?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBSCAN-477FA8?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/PCA-3B6F9C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/joblib-568DB5?style=for-the-badge&logoColor=white"/>
+</div>
 
 ---
 
