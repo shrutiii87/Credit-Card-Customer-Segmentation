@@ -249,6 +249,11 @@ Approximate averages in original currency units, computed from the model's clust
 
 ## 🌳 Part 4: Agglomerative Hierarchical Clustering
 
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/dddcae79-ee45-45c6-b7d0-423ab2f93e6c" />
+
+
+---
+
 ### 12. Dendrogram with Ward linkage.
 
 ```python
@@ -293,6 +298,11 @@ for method in ["ward", "complete", "average"]:
 
 ## 🔴 Part 5: DBSCAN Clustering
 
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/8e53bc6b-7717-4492-bc21-766450f0de21" />
+
+
+---
+
 ### 15. k-NN distance plot to estimate eps.
 
 ```python
@@ -335,6 +345,11 @@ min_samples_values = [3, 5, 8, 10]
 ---
 
 ## 📊 Part 6: Algorithm Comparison & Business Insights
+
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/6cec99b8-ffb0-4f21-83cd-ec0f3dbaf44f" />
+
+
+---
 
 ### 18. Internal metrics comparison.
 
