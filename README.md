@@ -47,6 +47,14 @@ The task is to explore and clean the data, engineer behavioural features, handle
 
 ---
 
+## 📷 watch the explanation 
+
+<a href="https://drive.google.com/file/d/15vDFUJr9X7zrzNdIjUDwq5qZUcjsZ44Z/view?usp=sharing" target="_blank">
+  <img src="https://img.shields.io/badge/WATCH-VIDEO-477FA8?style=for-the-badge&logo=google-drive&logoColor=white" alt="Watch Video"/>
+</a>
+
+---
+
 ## 🧬 Dataset Structure: Credit Card Customer Dataset
 
 | Field Name | Data Type | Description | Notes |
