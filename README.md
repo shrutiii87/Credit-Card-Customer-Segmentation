@@ -205,6 +205,11 @@ pca = PCA(n_components=0.95)
 
 ## 🔵 Part 3: K-Means Clustering
 
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/26e672ad-35ec-4c85-b9d0-64f92b2da8f4" />
+
+
+---
+
 ### 9. Elbow method and silhouette score for k = 2 to 10.
 
 ```python
