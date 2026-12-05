@@ -1,5 +1,5 @@
 
-<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/8b694a40-0575-43d9-a44e-c016a73d3635" />
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/53a5b188-1156-4d26-914c-fcb42c5937ac" />
 
 
 # 💳 Credit Card Customer Segmentation
