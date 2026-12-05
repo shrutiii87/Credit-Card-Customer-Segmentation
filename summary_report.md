@@ -3,7 +3,7 @@
 
 ## 1. Business problem and dataset
 
-<img width="2172" height="724" alt="805043db-97e4-4107-a66a-706dca0792f4" src="https://github.com/user-attachments/assets/4ee3384f-799e-474a-b781-98730c3d5637" />
+<img width="2640" height="864" alt="939767231_29373830578937906_7850245217968133479_n" src="https://github.com/user-attachments/assets/7233631c-b153-4ecd-910a-4a81651e64bb" />
 
 
 ---
@@ -11,6 +11,11 @@
 The bank wants to know how its cardholders actually use their cards, so that rewards, credit-limit and collections strategies can be targeted instead of one-size-fits-all. The dataset has **8,950 cardholders and 17 behavioural variables**: balance, purchases, cash advances, payments, credit limit, tenure and several frequency measures. Data quality was good: no duplicates, one missing `CREDIT_LIMIT` and 313 missing `MINIMUM_PAYMENTS` (median-imputed). **22.8% of customers never made a purchase**.
 
 ## 2. Feature engineering and preprocessing
+
+
+
+---
+
 I added four behavioural features: `Monthly_Avg_Purchase` and `Monthly_Avg_Cash_Advance` (spend divided by tenure, so customers with different account ages are comparable), `Limit_Usage` (balance ÷ credit limit, a utilisation/risk signal) and `Payment_to_Minpayment_Ratio` (repayment discipline). `PURCHASE_UTILISATION` (purchases ÷ limit) was also added.
 
 The monetary fields were heavily right-skewed (skewness up to 37), and distance-based clustering would be dominated by a few extreme customers. I therefore **capped five core columns at Q3 + 3·IQR, applied `log1p` to ten monetary columns, and standardised all 22 features** (mean 0, std 1). PCA (13 components, 95% variance) was explored, but clustering used the full scaled data for interpretability.
