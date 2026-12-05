@@ -401,6 +401,11 @@ for state in [0, 7, 21, 42, 99]:
 
 ## 🚀 Part 7: Pipeline & Deployment
 
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/f298b429-4b82-4227-9d3b-e5c326f24767" />
+
+
+---
+
 ### 22. Save the pipeline.
 
 ```python
