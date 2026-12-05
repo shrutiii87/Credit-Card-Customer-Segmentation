@@ -88,6 +88,11 @@ The task is to explore and clean the data, engineer behavioural features, handle
 
 ## 🧪 Part 1: Data Loading & Exploratory Data Analysis
 
+<img width="1200" height="400" alt="download" src="https://github.com/user-attachments/assets/e9e85f95-34b0-4f33-94f2-9c490f19924e" />
+
+
+---
+
 ### 1. Load the data and inspect shape, info and missing values.
 
 ```python
