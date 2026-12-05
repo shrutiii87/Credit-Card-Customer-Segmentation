@@ -1,6 +1,13 @@
 # Credit Card Customer Segmentation: Summary Report
 
+
 ## 1. Business problem and dataset
+
+<img width="2172" height="724" alt="805043db-97e4-4107-a66a-706dca0792f4" src="https://github.com/user-attachments/assets/4ee3384f-799e-474a-b781-98730c3d5637" />
+
+
+---
+
 The bank wants to know how its cardholders actually use their cards, so that rewards, credit-limit and collections strategies can be targeted instead of one-size-fits-all. The dataset has **8,950 cardholders and 17 behavioural variables**: balance, purchases, cash advances, payments, credit limit, tenure and several frequency measures. Data quality was good: no duplicates, one missing `CREDIT_LIMIT` and 313 missing `MINIMUM_PAYMENTS` (median-imputed). **22.8% of customers never made a purchase**.
 
 ## 2. Feature engineering and preprocessing
