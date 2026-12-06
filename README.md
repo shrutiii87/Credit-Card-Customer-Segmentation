@@ -13,12 +13,22 @@ This project is built on unsupervised clustering in machine learning. It covers 
 
 ## 📄 Problem Statement
 
-A bank holds behavioural data on 8,950 credit card holders but treats them all alike, so rewards, credit-limit and collection strategies are not matched to how different customers actually use their cards.
+<tr>
+<td width="60%" valign="top">
+<p>A bank holds behavioural data on 8,950 credit card holders but treats them all alike, so rewards, credit-limit and collection strategies are not matched to how different customers actually use their cards..</p>
 
-**Clustering**: group cardholders into segments with similar usage behaviour (no target column).
+<p><strong>Clustering</strong>Clustering: group cardholders into segments with similar usage behaviour (no target column)..</p>
 
-The task is to explore and clean the data, engineer behavioural features, handle outliers and skew, scale the features, build K-Means, Hierarchical and DBSCAN models, choose their parameters, compare them using internal metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz), profile each segment, and recommend a business action and an algorithm for deployment.
+<p> The task is to explore and clean the data, engineer behavioural features, handle outliers and skew, scale the features, build K-Means, Hierarchical and DBSCAN models, choose their parameters, compare them using internal metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz), profile each segment, and recommend a business action and an algorithm for deployment..</p>
+</td>
+<td width="40%" align="center" valign="middle">
 
+<img width="341" height="501" alt="5ee9b2b9-edaa-43f9-9960-26ddae6d0656" src="https://github.com/user-attachments/assets/b1ffac98-76b9-42b9-957c-fc781a1ce22b" />
+
+
+</td>
+</tr>
+</table>
 ---
 
 ## 📂 Project Files
