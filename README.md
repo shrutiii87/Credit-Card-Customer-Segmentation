@@ -5,6 +5,9 @@
 
 ---
 
+<img width="1184" height="1634" alt="download" src="https://github.com/user-attachments/assets/bff9eb46-18ee-4363-8537-83666a50d150" />
+
+
 This project is built on unsupervised clustering in machine learning. It covers K-Means, Agglomerative Hierarchical Clustering and DBSCAN, compares how each algorithm groups credit card holders by their spending, cash advance, payment and credit-limit behaviour, selects parameters with the elbow method, silhouette score and k-distance plots, and turns the resulting segments into business actions that help the bank decide which customers to target and how. The final scaler and K-Means model are saved with `joblib` and wrapped in a `predict_segment()` function for scoring new cardholders.
 
 ---
