@@ -15,7 +15,7 @@ This project is built on unsupervised clustering in machine learning. It covers 
 
 <table>
 <tr>
-<td width="60%" valign="middle">
+<td width="60%" align="center" valign="middle">
 
 A bank holds behavioural data on **8,950 credit card holders** but treats them all alike, so rewards, credit-limit and collection strategies are not matched to how different customers actually use their cards.
 
