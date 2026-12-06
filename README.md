@@ -35,7 +35,7 @@ A bank holds behavioural data on **8,950 credit card holders** but treats them a
 
 </td>
 
-<td width="40%" align="center" valign="middle">
+<td width="40%"  valign="middle">
 
 <img src="https://github.com/user-attachments/assets/b1ffac98-76b9-42b9-957c-fc781a1ce22b" width="260" alt="Credit Card Customer Clustering Animation"/>
 
