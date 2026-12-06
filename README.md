@@ -13,22 +13,36 @@ This project is built on unsupervised clustering in machine learning. It covers 
 
 ## 📄 Problem Statement
 
+<table>
 <tr>
-<td width="60%" valign="top">
-<p>A bank holds behavioural data on 8,950 credit card holders but treats them all alike, so rewards, credit-limit and collection strategies are not matched to how different customers actually use their cards..</p>
+<td width="60%" valign="middle">
 
-<p><strong>Clustering</strong>Clustering: group cardholders into segments with similar usage behaviour (no target column)..</p>
+A bank holds behavioural data on **8,950 credit card holders** but treats them all alike, so rewards, credit-limit and collection strategies are not matched to how different customers actually use their cards.
 
-<p> The task is to explore and clean the data, engineer behavioural features, handle outliers and skew, scale the features, build K-Means, Hierarchical and DBSCAN models, choose their parameters, compare them using internal metrics (Silhouette, Davies-Bouldin, Calinski-Harabasz), profile each segment, and recommend a business action and an algorithm for deployment..</p>
+<br>
+
+**Clustering:** Group cardholders into segments with similar usage behaviour (no target column).
+
+<br>
+
+**Project Tasks:**
+- Data exploration and cleaning
+- Feature engineering, outlier and skew handling
+- Feature scaling
+- K-Means, Hierarchical and DBSCAN clustering
+- Model tuning and evaluation using Silhouette, Davies-Bouldin and Calinski-Harabasz scores
+- Customer profiling and business recommendations
+
 </td>
+
 <td width="40%" align="center" valign="middle">
 
-<img width="341" height="501" alt="5ee9b2b9-edaa-43f9-9960-26ddae6d0656" src="https://github.com/user-attachments/assets/b1ffac98-76b9-42b9-957c-fc781a1ce22b" />
-
+<img src="https://github.com/user-attachments/assets/b1ffac98-76b9-42b9-957c-fc781a1ce22b" width="260" alt="Credit Card Customer Clustering Animation"/>
 
 </td>
 </tr>
 </table>
+
 ---
 
 ## 📂 Project Files
