@@ -11,11 +11,12 @@ This project is built on unsupervised clustering in machine learning. It covers 
 
 ---
 
+
 ## 📄 Problem Statement
 
 <table>
 <tr>
-<td width="60%" align="center" valign="middle">
+<td width="60%" valign="middle">
 
 A bank holds behavioural data on **8,950 credit card holders** but treats them all alike, so rewards, credit-limit and collection strategies are not matched to how different customers actually use their cards.
 
@@ -35,13 +36,14 @@ A bank holds behavioural data on **8,950 credit card holders** but treats them a
 
 </td>
 
-<td width="40%"  valign="middle">
+<td width="40%" align="center" valign="middle">
 
 <img src="https://github.com/user-attachments/assets/b1ffac98-76b9-42b9-957c-fc781a1ce22b" width="260" alt="Credit Card Customer Clustering Animation"/>
 
 </td>
 </tr>
 </table>
+
 
 ---
 
